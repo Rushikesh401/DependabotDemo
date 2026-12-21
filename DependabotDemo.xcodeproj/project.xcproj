@@ -15,19 +15,19 @@
       "kind": "remote",
       "repository": "https://github.com/Alamofire/Alamofire.git",
       "version": {
-        "version": "5.10.1",
+        "up-to-next-major-version": "5.10.1",
       },
     }, {
       "kind": "remote",
       "repository": "https://github.com/onevcat/Kingfisher.git",
       "version": {
-        "version": "8.3.0",
+        "up-to-next-major-version": "8.3.0",
       },
     }, {
       "kind": "remote",
       "repository": "https://github.com/firebase/firebase-ios-sdk.git",
       "version": {
-        "version": "12.1.0",
+        "up-to-next-major-version": "12.1.0",
       },
     },
   ],
